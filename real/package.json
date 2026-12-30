@@ -1,0 +1,18 @@
+{
+  "name": "real-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A typical small Node service: web framework, logger, validation, tests and lint.",
+  "dependencies": {
+    "express": "^5.1.0",
+    "pino": "^9.7.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.30.0",
+    "vitest": "^3.2.0"
+  },
+  "allowScripts": {
+    "esbuild": true
+  }
+}
